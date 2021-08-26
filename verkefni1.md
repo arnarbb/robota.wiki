@@ -1,6 +1,7 @@
 # verkefni 1
 
 ## flæðirit fyrir kóða
+### það var sagt að þetta uppfylti bæði flæðirit og sauðakóða
 ![flæðirit fyrir verkefni1](https://github.com/arnarbb/robota/blob/main/verkefni1/robo.PNG?raw=true)
 
 
@@ -11,7 +12,7 @@ https://youtu.be/kViKBqwcX4k
 
 
 ## kóðin
-
+### hérna er c++ kóðinn sem lætur þetta allt gerast.
 ```javascript
 #pragma config(Motor,  port1,           rightMotor,    tmotorNormal, openLoop, reversed)
 #pragma config(Motor,  port10,           leftMotor,     tmotorNormal, openLoop)
