@@ -4,6 +4,12 @@
 ![flæðirit fyrir verkefni1](https://github.com/arnarbb/robota/blob/main/verkefni1/robo.PNG?raw=true)
 
 
+## videið
+vídeoið er hér fyrir neðan þar sem hann robotin sýnir listir sínar.
+
+https://youtu.be/kViKBqwcX4k
+
+
 ## kóðin
 
 ```javascript
