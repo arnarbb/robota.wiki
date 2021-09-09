@@ -1,3 +1,5 @@
+
+***
 ## suaðakóði með útreikningum
 
 dekk = 4 inches = 101mm 
@@ -139,3 +141,5 @@ task main()
 */
 
 ```
+## video:
+link:
