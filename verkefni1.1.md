@@ -1,6 +1,6 @@
 # verkefni 1
 
-## flæðirit fyrir kóða
+## flæðirit/sauðakóði fyrir kóða
 ### það var sagt að þetta uppfylti bæði flæðirit og sauðakóða
 ![flæðirit fyrir verkefni1](https://github.com/arnarbb/robota/blob/main/verkefni1/robo.PNG?raw=true)
 
