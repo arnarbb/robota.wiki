@@ -1,3 +1,9 @@
+## sauðakóði og flowchart
+
+
+## video
+
+
 ## code
 ```javascript
 #pragma config(I2C_Usage, I2C1, i2cSensors)
