@@ -15,11 +15,12 @@ motor[Leftmotor]  = 127;
 motor[Rightmotor] = 127;
 
 }
+motor[right]=0;
+motor[left]=0;
 
 ![flowchart](https://i.gyazo.com/2e60b94aa7df4a1e368e426ec1c380e6.png)
 
-motor[right]=0;
-motor[left]=0;
+
 
 ***
 ```javascript
