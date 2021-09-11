@@ -1,5 +1,7 @@
 ## sauðakóði og flowchart
 
+útreikningar fyrir beigju:
+D = 33cm, d = 10.16cm.... D/d = 3,2
 
 ## video
 link:https://youtu.be/SKYafDR2_is
