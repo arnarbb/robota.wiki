@@ -4,7 +4,7 @@
 D = 33cm, d = 10.16cm.... D/d = 3,2
 
 ### flowcchart fyrir beigju:
-https://i.gyazo.com/b33350792d860e3f49bfa838ba12c206.png
+![flow](https://i.gyazo.com/b33350792d860e3f49bfa838ba12c206.png)
 
 ### flow chart fyirir þrautabrautt:
 
