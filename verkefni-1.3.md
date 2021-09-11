@@ -29,6 +29,9 @@ drive(áfram)
 ## video
 ### link:https://youtu.be/SKYafDR2_is
 
+
+***
+
 ## code
 ```javascript
 #pragma config(I2C_Usage, I2C1, i2cSensors)
