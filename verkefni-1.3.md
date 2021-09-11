@@ -7,6 +7,7 @@ D = 33cm, d = 10.16cm.... D/d = 3,2
 ![flow](https://i.gyazo.com/b33350792d860e3f49bfa838ba12c206.png)
 
 ### flow chart fyirir þrautabrautt:
+![flow2](https://i.gyazo.com/f2ccc58d781bc072c7f29883139f6090.png)
 
 
 ## video
