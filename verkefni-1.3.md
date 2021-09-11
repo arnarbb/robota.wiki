@@ -3,6 +3,22 @@
 útreikningar fyrir beigju:
 D = 33cm, d = 10.16cm.... D/d = 3,2
 
+
+### sauðakóði fyrir þraut
+array[14] = {beyjur} 
+
+for i in array{
+	resetEncoder
+	drive(áfram)
+	bíða(1sec)
+	resetEncoder
+	turn(array[i], 90 gráður) <--- beyjan
+	bíða(1sec)
+}
+svo keyra einusinni
+drive(áfram)
+
+
 ### flowcchart fyrir beigju:
 ![flow](https://i.gyazo.com/b33350792d860e3f49bfa838ba12c206.png)
 
