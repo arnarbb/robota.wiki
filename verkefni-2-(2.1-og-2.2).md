@@ -9,13 +9,14 @@
 
 
 ## video 2.2
-### það er .md skjal í þessu reop með tökkum
+
 ### link: https://www.youtube.com/watch?v=pHeokhIONhQ
 
 
 # code:
 
 ## code 2.1
+### það er .md skjal í þessu reop með tökkum
 ###  með task stopTasks() sem stopar  hann í gerðum.
 
 ```javascript
