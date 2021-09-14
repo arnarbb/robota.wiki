@@ -1,7 +1,7 @@
 ### herna eru báðir liðir í verkefni 2
 
 ### 2.1
-![s](https://gyazo.com/beb4b1e4254abe347e56ee56b34029a3)
+![s](https://i.gyazo.com/beb4b1e4254abe347e56ee56b34029a3.png)
 
 ### 2.2
 
