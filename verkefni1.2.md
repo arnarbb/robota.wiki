@@ -108,40 +108,7 @@ task main()
 
 
 
-/*
-//+++++++++++++++++++++++++++++++++++++++++++++| MAIN |+++++++++++++++++++++++++++++++++++++++++++++++
-task main()
-{
-	wait1Msec(2000);							// Robot waits for 2000 milliseconds before executing program
 
-	SensorValue[rightEncoder] = 0;	  // Set the encoder so that it starts counting at 0
-	SensorValue[leftEncoder]  = 0;	  // Set the encoder so that it starts counting at 0
-
-	while(1 == 1)		// Creates an infinite loop, since "true" always evaluates to true
-	{
-		if(SensorValue[rightEncoder] == SensorValue[leftEncoder]) // If rightEncoder has counted the same amount as leftEncoder:
-		{
-			// Move Forward
-			motor[rightMotor] = 80;		    // Right Motor is run at power level 80
-			motor[leftMotor]  = 80;		    // Left Motor is run at power level 80
-		}
-		else if(SensorValue[rightEncoder] > SensorValue[leftEncoder])	// If rightEncoder has counted more encoder counts
-		{
-			// Turn slightly right
-			motor[rightMotor] = 60;		    // Right Motor is run at power level 60
-			motor[leftMotor]  = 80;		    // Left Motor is run at power level 80
-		}
-		else	// Only runs if leftEncoder has counted more encoder counts
-		{
-			// Turn slightly left
-			motor[rightMotor] = 80;		    // Right Motor is run at power level 80
-			motor[leftMotor]  = 60;		    // Left Motor is run at power level 60
-		}
-	}
-
-}
-//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-*/
 
 ```
 ## video:
