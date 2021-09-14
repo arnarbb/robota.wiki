@@ -9,14 +9,17 @@
 
 
 ## video 2.2
+### það er .md skjal í þessu reop með tökkum
 ### link: https://www.youtube.com/watch?v=pHeokhIONhQ
 
 
 # code:
 
 ## code 2.1
-```javascript
+###  með task stopTasks() sem stopar  hann í gerðum.
 
+```javascript
+ 
 #pragma config(Motor,  port1,           leftMotor,     tmotorVex393, openLoop, reversed)
 #pragma config(Motor,  port6,           clawMotor,     tmotorVex269, openLoop, reversed)
 #pragma config(Motor,  port7,           armMotor,      tmotorVex393, openLoop, reversed)
