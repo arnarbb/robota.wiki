@@ -67,11 +67,7 @@ drive(áfram)
 #define BASEDIST 562
 const float BASEDEG = 3.2;
 
-	/*
-	while(abs(nMotorEncoder[leftMotor])< BASEDEG * deg){
-		motor[rightMotor] = deg;		  // Motor on port2 is run at full (-127) power reverse
-		motor[leftMotor]  = d;			// Motor on port3 is run at full (127) power forwa
-		*/
+
 
 void turn(int b_f ,int deg){
 		while(abs(nMotorEncoder[rightMotor])< BASEDEG * deg){
@@ -137,54 +133,6 @@ task main()
 
 
 
-/*
 
-task main()
-{
-	wait1Msec(2000);
-	for(int i = 1;i<6;i++){
-	drive(BASEDIST*i,1);
-	resetEncoder();
-	drive(BASEDIST*i,-1);
-	resetEncoder();
-}
-}
-
-
-
-
-//+++++++++++++++++++++++++++++++++++++++++++++| MAIN |+++++++++++++++++++++++++++++++++++++++++++++++
-task main()
-{
-	wait1Msec(2000);							// Robot waits for 2000 milliseconds before executing program
-
-	SensorValue[rightEncoder] = 0;	  // Set the encoder so that it starts counting at 0
-	SensorValue[leftEncoder]  = 0;	  // Set the encoder so that it starts counting at 0
-
-	while(1 == 1)		// Creates an infinite loop, since "true" always evaluates to true
-	{
-		if(SensorValue[rightEncoder] == SensorValue[leftEncoder]) // If rightEncoder has counted the same amount as leftEncoder:
-		{
-			// Move Forward
-			motor[rightMotor] = 80;		    // Right Motor is run at power level 80
-			motor[leftMotor]  = 80;		    // Left Motor is run at power level 80
-		}
-		else if(SensorValue[rightEncoder] > SensorValue[leftEncoder])	// If rightEncoder has counted more encoder counts
-		{
-			// Turn slightly right
-			motor[rightMotor] = 60;		    // Right Motor is run at power level 60
-			motor[leftMotor]  = 80;		    // Left Motor is run at power level 80
-		}
-		else	// Only runs if leftEncoder has counted more encoder counts
-		{
-			// Turn slightly left
-			motor[rightMotor] = 80;		    // Right Motor is run at power level 80
-			motor[leftMotor]  = 60;		    // Left Motor is run at power level 60
-		}
-	}
-
-}
-//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-*/
 
 ```
