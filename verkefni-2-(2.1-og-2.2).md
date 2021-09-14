@@ -1,4 +1,4 @@
-### herna eru báðir liðir í verkefni 2(sauðacodi og flowcart,video,code)
+### herna eru báðir liðir í verkefni 2
 
 
 
