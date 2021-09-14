@@ -1,7 +1,14 @@
 ### herna eru báðir liðir í verkefni 2
 
+## flowchart og sauðakóði:
 
 
+
+
+
+
+
+***
 ## video 2.1
 ### link: https://www.youtube.com/watch?v=HAL7tE2N4mM
 
