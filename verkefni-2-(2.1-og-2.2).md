@@ -1,4 +1,5 @@
-## her
+### herna eru báðir liðir í verkefni 2(sauðacodi og flowcart,video,code)
+
 
 
 ## video 2.1
