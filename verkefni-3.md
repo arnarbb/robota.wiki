@@ -6,6 +6,22 @@
 
 ### sauða kóði
 
+```javascript
+while(1==1){
+neiðarnaðður(stopa);
+
+while(ljós eru á){
+  while(ekki of nálægt vegg){
+    keyra beint;
+
+
+ }
+  beygja(random, 90);
+}
+motorar = 0;
+}
+```
+
 ***
 # video
 
