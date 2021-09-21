@@ -25,6 +25,8 @@ motorar = 0;
 ***
 # video
 
+### linkur: [video](https://youtu.be/oB2bL5Ei8Dk)
+
 ***
 # codin
 
