@@ -1,5 +1,10 @@
 # flowchart og sauðakoði
 
+### flowchartið
+![flow](https://github.com/arnarbb/robota/blob/main/flowchart.PNG?raw=true)
+
+
+### sauða kóði
 
 ***
 # video
