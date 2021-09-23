@@ -1,11 +1,11 @@
 # flowchart
-
+![flow](https://github.com/arnarbb/robota/blob/main/flowchart4.PNG?raw=true)
 
 
 
 ***
 # video
-link:[flow](https://github.com/arnarbb/robota/blob/main/flowchart4.PNG?raw=true)
+link:
 
 ***
 # code
