@@ -5,7 +5,7 @@
 
 ***
 # video
-link:
+link:[video](https://youtu.be/SC8LuWqBMQQ)
 
 ***
 # code
