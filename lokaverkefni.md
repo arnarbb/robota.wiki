@@ -8,7 +8,7 @@
 
 ***
 
-## sauðakóði  og svo mynd af þraut
+## sauðakóði 
 
 ```javascript
 function allt()
