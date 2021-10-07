@@ -41,6 +41,12 @@ allt();
 
 }
 ```
+***
+
+### mynd af þraut
+
+
+***
 ## video
 ### linkur:link
 ***
