@@ -48,7 +48,7 @@ allt();
 
 ***
 ## video
-### linkur:link
+### linkur:[video](https://youtu.be/g_fje7tne5w)
 ***
 ## kóðin
 ```javascript
