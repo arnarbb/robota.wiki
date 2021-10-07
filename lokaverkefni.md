@@ -44,7 +44,7 @@ allt();
 ***
 
 ### mynd af þraut
-
+![mynd](https://github.com/arnarbb/robota/blob/main/myndaf%C3%BEraut.PNG?raw=true)
 
 ***
 ## video
@@ -168,12 +168,15 @@ void turn2(int b_f){
 
 }
 
+
+// þetta er aðal fallið
 void allt(){
+// while það er ljós
 while(SensorValue(lightSensor) < 300) // While the ambient lightSensor reads a value greater than 200
 {
-	//ef ljós er kveikt
+	// ef hann sér bollan
 	while(SensorValue(sonarSensor) < 30){
-	//keyrir
+	// tekkur up bolla og keyrir 
 		motor[rightMotor] = 0;
 		motor[leftMotor] = 0;
 		motor[clawMotor] = 127;
@@ -198,7 +201,9 @@ while(SensorValue(lightSensor) < 300) // While the ambient lightSensor reads a v
 		}
 
 
-	// RIGHT sensor sees dark:
+	// fylgir línu
+
+
     if(SensorValue(lineFollowerRIGHT) > threshold)
     {
       // counter-steer right:
