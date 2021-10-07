@@ -1,3 +1,13 @@
+## listi yfir það sem var notað
+### light sensor
+### sonair sensor(fjarlægðar skinjari)
+### line follow skinjara(stk: 3) 
+### arm motor og claw motor
+### sensorPotentiometer
+
+
+***
+
 ## sauðakóði  og svo mynd af þraut
 
 ```javascript
